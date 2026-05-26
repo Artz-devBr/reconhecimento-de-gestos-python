@@ -1,8 +1,8 @@
-# Detector de Gestos e Expressões
+# GestureLink
 
 ## Objetivo do Projeto
 
-Este projeto cria um software de interação humano-computador baseado em visão. O sistema monitora o usuário em tempo real pela câmera, interpreta expressões faciais e gestos manuais e transforma esses movimentos em gatilhos para acionar ações de saída.
+GestureLink é um software de interação humano-computador baseado em visão: monitora o usuário em tempo real pela câmera, interpreta expressões faciais e gestos manuais e transforma esses movimentos em gatilhos para acionar ações no computador.
 
 ## Conceito de Funcionamento
 
